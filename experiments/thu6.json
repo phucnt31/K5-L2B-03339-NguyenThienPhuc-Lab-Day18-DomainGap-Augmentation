@@ -1,0 +1,21 @@
+{
+    "note": "Từ thu5, thêm augmentation nâng cao offline (copies=1, apply_to=synth, style=fda, paste_car=3, paste_person=2) để chuyển phong cách màu và tăng mật độ xe, người cỡ nhỏ trên ảnh mô phỏng.",
+    "real": 1,
+    "synth": {
+        "count": 100
+    },
+    "augment": {
+        "fliplr": 0.5,
+        "mosaic": 0.7
+    },
+    "offline": {
+        "copies": 1,
+        "apply_to": "synth",
+        "style": "fda",
+        "paste_car": 3,
+        "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}

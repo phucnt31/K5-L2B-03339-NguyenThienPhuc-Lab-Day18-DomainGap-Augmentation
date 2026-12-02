@@ -1,0 +1,88 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu5, thêm augmentation nâng cao offline (copies=1, apply_to=synth, style=fda, paste_car=3, paste_person=2) để chuyển phong cách màu và tăng mật độ xe, người cỡ nhỏ trên ảnh mô phỏng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.7
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 409,
+  "labels": "0bd6470c0ab6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 17,
+        "fp": 4,
+        "ap50": 69.1,
+        "recall": 53.1,
+        "precision": 81.0
+      },
+      "car": {
+        "support": 110,
+        "tp": 61,
+        "fp": 15,
+        "ap50": 64.8,
+        "recall": 55.5,
+        "precision": 80.3
+      },
+      "all": {
+        "support": 142,
+        "tp": 78,
+        "fp": 19,
+        "ap50": 66.9,
+        "recall": 54.9,
+        "precision": 80.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

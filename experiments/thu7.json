@@ -1,0 +1,15 @@
+{
+    "note": "Kết hợp cấu hình thu5 (fliplr=0.5, mosaic=0.7) nhưng tăng real lên 3 (90 lượt ảnh thật) và iterations=600 để cân bằng tỉ lệ thật-mô phỏng gần 1:1.",
+    "real": 3,
+    "synth": {
+        "count": 100
+    },
+    "augment": {
+        "fliplr": 0.5,
+        "mosaic": 0.7
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+}
