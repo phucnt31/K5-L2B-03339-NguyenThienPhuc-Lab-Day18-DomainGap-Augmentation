@@ -1,0 +1,16 @@
+{
+    "note": "Giữ cấu hình thu3 nhưng lọc synthetic ban ngày và có ít nhất 1 ô tô (night=0, min_car=1) để bỏ ảnh đêm và ảnh chỉ có xe buýt.",
+    "real": 1,
+    "synth": {
+        "count": 100,
+        "night": 0,
+        "min_car": 1
+    },
+    "augment": {
+        "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}
